@@ -11,7 +11,7 @@ import { useDocumentMeta } from "@/hooks/useDocumentMeta";
 // study, the projects list, or the education page. Keep it that way.
 const highlights = [
   { value: "4+", label: "Years of hands-on experience" },
-  { value: "224 Mbps", label: "Usable capacity, up from 190" },
+  { value: "545 Mbps", label: "Usable capacity, up from 190" },
   { value: "Zero", label: "Customer downtime during that change" },
   { value: String(caseStudiesData.length), label: "Software projects built" },
 ];
@@ -138,7 +138,7 @@ const About = () => {
                     MikroTik RouterOS 7
                   </strong>{" "}
                   I designed dual link load balancing and automatic failover
-                  that raised usable capacity from 190 to 224 Mbps with no
+                  that raised usable capacity from 190 to 545 Mbps with no
                   customer downtime.
                 </p>
                 <p>

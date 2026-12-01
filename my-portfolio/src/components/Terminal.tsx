@@ -36,7 +36,7 @@ Experience: 4+ years`,
 Network Engineering:
   MikroTik RouterOS 7, dual link load balancing, automatic failover,
   policy routing (routing tables, mangle rules, connection marks, health check scripts)
-  > Raised usable capacity from 190 to 224 Mbps with no customer downtime.
+  > Raised usable capacity from 190 to 545 Mbps with no customer downtime.
 
 Fault Diagnosis:
   Optics, VLAN, ARP, routing, packet capture
@@ -72,7 +72,7 @@ X:        https://x.com/BTripatakah`,
     projects: () => `Network engineering:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 1. Dual link load balancing and automatic failover
-   MikroTik RouterOS 7. Usable capacity 190 -> 224 Mbps, no customer downtime.
+   MikroTik RouterOS 7. Usable capacity 190 -> 545 Mbps, no customer downtime.
 
 2. Multi provider outage diagnosis
    Optics, VLAN, ARP, routing, packet capture. Fault proven upstream.

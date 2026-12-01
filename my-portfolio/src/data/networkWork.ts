@@ -25,12 +25,12 @@ export const networkWork: NetworkCase[] = [
     title: 'Dual link load balancing and automatic failover',
     kind: 'Network design',
     summary:
-      'Designed dual link load balancing and automatic failover on MikroTik RouterOS 7, raising usable capacity from 190 to 224 Mbps with no customer downtime.',
+      'Designed dual link load balancing and automatic failover on MikroTik RouterOS 7, raising usable capacity from 190 to 545 Mbps with no customer downtime.',
     context: 'Designed while working at an internet service provider.',
     platform: ['MikroTik RouterOS 7'],
     outcomes: [
       { label: 'Usable capacity before', value: '190 Mbps' },
-      { label: 'Usable capacity after', value: '224 Mbps' },
+      { label: 'Usable capacity after', value: '545 Mbps' },
       { label: 'Customer downtime', value: 'None' },
     ],
     involved: {

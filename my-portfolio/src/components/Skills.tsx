@@ -22,7 +22,7 @@ const categories = [
   {
     name: 'Network Engineering',
     evidence:
-      'Designed dual link load balancing and automatic failover on MikroTik RouterOS 7, raising usable capacity from 190 to 224 Mbps with no customer downtime.',
+      'Designed dual link load balancing and automatic failover on MikroTik RouterOS 7, raising usable capacity from 190 to 545 Mbps with no customer downtime.',
     skills: [
       'MikroTik RouterOS 7',
       'Dual link load balancing',

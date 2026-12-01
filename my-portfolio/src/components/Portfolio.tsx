@@ -29,7 +29,7 @@ const socialLinks = [
   { icon: Twitter, href: "https://x.com/BTripatakah", label: "X" },
 ];
 
-// Every figure is backed by something on the site. The 224 Mbps result lives
+// Every figure is backed by something on the site. The 545 Mbps result lives
 // in the featured card beside the headline, so it is not repeated here.
 const stats = [
   { value: "3+", label: "Years experience" },
@@ -260,7 +260,7 @@ const Portfolio = () => {
                 <p className="label-mono">Network result</p>
                 <p className="mt-4 flex items-baseline gap-2">
                   <span className="text-4xl font-medium tracking-[-0.04em]">
-                    224
+                    545
                   </span>
                   <span className="text-base text-muted-foreground">Mbps</span>
                 </p>

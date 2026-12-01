@@ -20,7 +20,7 @@ const services = [
       'Fault diagnosis from optics to packet capture',
     ],
     proof: {
-      label: 'Failover case study: 190 to 224 Mbps, no customer downtime',
+      label: 'Failover case study: 190 to 545 Mbps, no customer downtime',
       href: '/work/dual-link-failover',
     },
   },
