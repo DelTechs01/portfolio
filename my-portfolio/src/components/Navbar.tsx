@@ -44,14 +44,14 @@ const Navbar = () => {
       >
         <Link
           href="/"
-          aria-label="Kweyu Delron - home"
+          aria-label="Delron Kweyu - home"
           className="group flex items-center gap-2.5 text-[15px] font-medium tracking-tight"
         >
           <span
             aria-hidden
             className="size-2 rounded-full bg-primary shadow-[0_0_12px_var(--primary)] transition-transform duration-300 group-hover:scale-125"
           />
-          Kweyu Delron
+          Delron Kweyu
         </Link>
 
         {/* Desktop navigation */}
