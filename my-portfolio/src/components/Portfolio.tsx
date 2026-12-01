@@ -16,10 +16,7 @@ import { caseStudiesData } from "@/data/caseStudies";
 import { networkWork } from "@/data/networkWork";
 import { useDocumentMeta } from "@/hooks/useDocumentMeta";
 
-// The Resume / Download CV buttons stay hidden until a CV exists.
-// To enable: put the PDF at public/Kweyu_Delron__CV.pdf, then set
-//   const CV_URL: string | null = "/Kweyu_Delron__CV.pdf";
-const CV_URL: string | null = null;
+const CV_URL: string | null = "/Kweyu_Delron__CV.pdf";
 const EMAIL = "kweyudelron37@gmail.com";
 
 const socialLinks = [
@@ -35,24 +32,24 @@ const socialLinks = [
 // Every figure is backed by something on the site. The 224 Mbps result lives
 // in the featured card beside the headline, so it is not repeated here.
 const stats = [
-  { value: "4+", label: "Years experience" },
-  { value: String(networkWork.length), label: "Network case studies" },
+  { value: "3+", label: "Years experience" },
+  { value: "5", label: "Live systems shipped" },
   { value: String(caseStudiesData.length), label: "Software projects" },
-  { value: "RouterOS 7", label: "Primary platform" },
+  { value: String(networkWork.length), label: "Network case studies" },
 ];
 
 const stack = [
   "MikroTik RouterOS 7",
-  "Policy routing",
+  "FTTH / FTTB",
+  "Fiber Splicing",
   "PPPoE",
-  "Hotspot",
-  "DHCP & NAT",
-  "Packet capture",
   "React",
   "TypeScript",
   "Node.js",
+  "PHP",
   "Python",
   "PostgreSQL",
+  "MySQL",
 ];
 
 // The rest of the site, as a fast index from the About section.
@@ -178,10 +175,10 @@ const Portfolio = () => {
             </p>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              I run internet service provider operations, design load balancing
-              and failover on MikroTik RouterOS 7, diagnose faults from optics
-              to packet capture, and build web platforms for billing, messaging
-              and AI agents.
+              I deploy fiber-optic network infrastructure (FTTH/FTTB), design
+              load balancing and failover on MikroTik RouterOS 7, and build web
+              platforms for education, healthcare, billing, messaging and AI
+              agents. 5 live systems shipped end-to-end as sole engineer.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-3">

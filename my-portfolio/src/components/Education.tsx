@@ -1,12 +1,11 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
-  GraduationCap, Award, Calendar, MapPin, BookOpen, Star, CheckCircle2, Eye,
+  GraduationCap, Award, Calendar, MapPin, BookOpen, Star, Eye,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import PageHeader from '@/components/PageHeader';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
@@ -25,14 +24,8 @@ const Education = () => {
       institution: 'Kirinyaga University (KyU)',
       location: 'Kutus, Kirinyaga',
       period: '2022 - 2026',
-      gpa: '3.8/4.0',
       specialization: 'Software Engineering - Current',
       logo: 'https://www.kyu.ac.ke/images/kyu_logosmall2.png',
-      achievements: [
-        'Student Body President',
-        'Hackathon Winner (3x)',
-        'Outstanding Senior Award',
-      ],
       coursework: [
         'Data Structures & Algorithms',
         'Operating Systems',
@@ -40,6 +33,22 @@ const Education = () => {
         'Web Development',
         'Software Engineering',
         'Computer Networks',
+      ],
+    },
+    {
+      degree: 'Software Development Program',
+      institution: 'Power Learn Project (PLP)',
+      location: 'Remote',
+      period: '2023 - 2025',
+      specialization: 'Full-Stack Development (MERN)',
+      logo: 'https://academy.powerlearnprojectafrica.org/assets/logo.CAPAuQa5.png',
+      coursework: [
+        'Python',
+        'Web Technologies',
+        'Database Management',
+        'Software Engineering Essentials',
+        'Full-Stack Development (MERN)',
+        'Startup Building & Employability',
       ],
     },
   ];
@@ -95,6 +104,17 @@ const Education = () => {
     },
     {
       id: 5,
+      name: 'Mobile Testing',
+      issuer: 'Cyber Pro Africa',
+      issuerLogo: 'https://cyberpro.africa/wp-content/uploads/2023/01/logo.png',
+      category: 'Testing',
+      issueDate: '2024',
+      shortDescription: 'Completed a course in mobile application testing methodologies and best practices.',
+      fullDescription: 'Successfully completed the Mobile Testing course offered by Cyber Pro Africa, covering mobile application testing strategies, tools, and best practices across Android and iOS platforms.',
+      message: 'Quality assurance for mobile applications.',
+    },
+    {
+      id: 6,
       name: 'Getting Started with Cisco Packet Tracer',
       issuer: 'Cisco Networking Academy',
       issuerLogo: 'https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg',
@@ -208,38 +228,17 @@ const Education = () => {
                         </div>
 
                         <div className="flex flex-wrap gap-3">
-                          <Badge variant="secondary" className="px-3 py-1">
-                            <Star className="w-3 h-3 mr-1.5" />
-                            GPA: {edu.gpa}
-                          </Badge>
                           <Badge variant="secondary" className="px-3 py-1">{edu.specialization}</Badge>
                         </div>
 
-                        <Tabs defaultValue="achievements" className="w-full mt-2">
-                          <TabsList className="grid w-full grid-cols-2">
-                            <TabsTrigger value="achievements">Achievements</TabsTrigger>
-                            <TabsTrigger value="coursework">Coursework</TabsTrigger>
-                          </TabsList>
-
-                          <TabsContent value="achievements" className="mt-5">
-                            <ul className="grid md:grid-cols-2 gap-3">
-                              {edu.achievements.map((achievement, i) => (
-                                <li key={i} className="flex items-start gap-2 text-sm">
-                                  <CheckCircle2 className="w-4 h-4 text-primary mt-0.5 flex-shrink-0" />
-                                  <span>{achievement}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </TabsContent>
-
-                          <TabsContent value="coursework" className="mt-5">
-                            <div className="flex flex-wrap gap-2">
-                              {edu.coursework.map((course, i) => (
-                                <Badge key={i} variant="outline" className="px-3 py-1 text-sm">{course}</Badge>
-                              ))}
-                            </div>
-                          </TabsContent>
-                        </Tabs>
+                        <div className="mt-4">
+                          <p className="text-sm font-medium mb-3">Coursework</p>
+                          <div className="flex flex-wrap gap-2">
+                            {edu.coursework.map((course, i) => (
+                              <Badge key={i} variant="outline" className="px-3 py-1 text-sm">{course}</Badge>
+                            ))}
+                          </div>
+                        </div>
                       </div>
                     </div>
                   </CardContent>
@@ -308,6 +307,7 @@ const Education = () => {
                     </p>
 
                     <div className="mt-6">
+                      {cert.imageUrl ? (
                       <Dialog>
                         <DialogTrigger asChild>
                           <Button variant="outline" className="w-full">
@@ -361,6 +361,9 @@ const Education = () => {
                           </div>
                         </DialogContent>
                       </Dialog>
+                      ) : (
+                        <p className="text-xs text-center text-muted-foreground">Certificate on file</p>
+                      )}
                     </div>
                   </CardContent>
                 </Card>

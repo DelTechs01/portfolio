@@ -1,6 +1,7 @@
 import { Link } from "wouter";
-import { ArrowRight, Zap, Shield, Users, Globe } from "lucide-react";
+import { ArrowRight, Zap, Shield, Users, Globe, Briefcase, Calendar } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import { caseStudiesData } from "@/data/caseStudies";
@@ -13,6 +14,45 @@ const highlights = [
   { value: "224 Mbps", label: "Usable capacity, up from 190" },
   { value: "Zero", label: "Customer downtime during that change" },
   { value: String(caseStudiesData.length), label: "Software projects built" },
+];
+
+const experience = [
+  {
+    title: "Founder & Lead Software Engineer",
+    company: "Constel AI",
+    location: "Nairobi, Kenya (Remote)",
+    period: "Jan 2024 -- Present",
+    highlights: [
+      "Architected and launched MUA ODeL, the official eLearning platform for Management University of Africa",
+      "Engineered EastMedic HMS, a hospital management system for patient records, billing, and pharmacy inventory",
+      "Built Constel AI, an AI agent platform with an integrated copilot, from concept to production in 8 weeks",
+      "Developed Cloud SMS Engine, a bulk messaging platform with real-time analytics and a REST API",
+      "Designed Cloud ISP Engine, a billing and subscriber management system for internet service providers",
+    ],
+  },
+  {
+    title: "Senior Network Technician",
+    company: "Ryantel",
+    location: "Kenya",
+    period: "2024 -- Present",
+    highlights: [
+      "Execute end-to-end FTTH and FTTB installations including aerial fiber runs, cable routing, and drop terminations",
+      "Configure CPE, ONTs, routers, and switches for residential and enterprise clients",
+      "Perform fiber splicing, OTDR testing, and fault isolation to maintain network uptime",
+      "Coordinate with field teams on infrastructure rollouts, site surveys, and capacity planning",
+    ],
+  },
+  {
+    title: "Software Development Engineer (Trainee)",
+    company: "Power Learn Project",
+    location: "Remote",
+    period: "Feb 2023 -- Mar 2025",
+    highlights: [
+      "Completed intensive MERN full-stack development program, building 10+ web applications",
+      "Designed and deployed RESTful APIs with authentication and role-based access control",
+      "Received certification in full-stack software development (Cohort VII, February 2025)",
+    ],
+  },
 ];
 
 const values = [
@@ -75,32 +115,42 @@ const About = () => {
                 <p>
                   I&apos;m a{" "}
                   <strong className="font-medium text-foreground">
-                    Network Engineer
+                    Software Engineer
                   </strong>{" "}
                   and{" "}
                   <strong className="font-medium text-foreground">
-                    Software Engineer
-                  </strong>
-                  . I work at an internet service provider, where I run
-                  operations: PPPoE, hotspot, DHCP, NAT and provider
-                  escalation.
+                    Network Engineer
+                  </strong>{" "}
+                  with 3+ years of experience designing production web
+                  platforms and deploying fiber-optic network infrastructure.
+                  I&apos;ve shipped 5 live systems across education,
+                  healthcare, telecommunications, and AI.
                 </p>
                 <p>
-                  On{" "}
+                  As a{" "}
+                  <strong className="font-medium text-foreground">
+                    Senior Network Technician at Ryantel
+                  </strong>
+                  , I deliver enterprise FTTH/FTTB installations, fiber
+                  splicing, OTDR testing, CPE configuration, and last-mile
+                  connectivity. On{" "}
                   <strong className="font-medium text-foreground">
                     MikroTik RouterOS 7
                   </strong>{" "}
                   I designed dual link load balancing and automatic failover
                   that raised usable capacity from 190 to 224 Mbps with no
-                  customer downtime, built on policy routing with routing
-                  tables, mangle rules, connection marks and health check
-                  scripts.
+                  customer downtime.
                 </p>
                 <p>
-                  I also build software: an AI agent platform, a bulk SMS
-                  platform, an ISP billing system and a hospital management
-                  system. I&apos;m completing a BSc in Software Engineering at
-                  Kirinyaga University.
+                  As{" "}
+                  <strong className="font-medium text-foreground">
+                    Founder of Constel AI
+                  </strong>
+                  , I build web platforms end-to-end: an AI agent platform, a
+                  bulk SMS engine, an ISP billing system, a hospital
+                  management system, and the official eLearning portal for
+                  Management University of Africa. I&apos;m completing a BSc
+                  in Software Engineering at Kirinyaga University.
                 </p>
               </div>
 
@@ -133,6 +183,55 @@ const About = () => {
               </div>
             </Reveal>
           </div>
+        </div>
+      </section>
+
+      {/* Professional Experience */}
+      <section className="py-20 lg:py-28 border-t border-border">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center gap-3 mb-3">
+            <Briefcase className="w-5 h-5 text-primary" />
+            <p className="label-mono">Experience</p>
+          </div>
+          <h2 className="text-3xl md:text-4xl font-medium tracking-[-0.03em] mb-12">
+            Professional experience
+          </h2>
+
+          <ol className="relative ml-2 border-l border-border">
+            {experience.map((role, index) => (
+              <Reveal key={role.title} delay={index * 0.06}>
+                <li className="relative pb-12 pl-8 last:pb-0">
+                  <span
+                    aria-hidden
+                    className="absolute -left-[5px] top-1.5 size-[9px] rounded-full bg-primary ring-4 ring-background"
+                  />
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-1">
+                    <h3 className="text-xl font-medium tracking-tight">
+                      {role.title}
+                    </h3>
+                    <Badge variant="secondary">{role.company}</Badge>
+                  </div>
+                  <p className="flex items-center gap-2 text-sm text-muted-foreground mb-4">
+                    <Calendar className="w-3.5 h-3.5" />
+                    {role.period}
+                    <span aria-hidden className="mx-1">--</span>
+                    {role.location}
+                  </p>
+                  <ul className="space-y-2">
+                    {role.highlights.map((item) => (
+                      <li
+                        key={item}
+                        className="flex items-start gap-2.5 text-sm text-muted-foreground leading-relaxed"
+                      >
+                        <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-primary/60" />
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
         </div>
       </section>
 

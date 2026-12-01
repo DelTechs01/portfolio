@@ -2,15 +2,17 @@ import PageHeader from '@/components/PageHeader';
 import Reveal from '@/components/Reveal';
 import { useDocumentMeta } from '@/hooks/useDocumentMeta';
 
-// What I lead with: every item here comes from the network work below.
 const coreStack = [
   'MikroTik RouterOS 7',
+  'FTTH / FTTB',
+  'Fiber Splicing',
   'Load balancing & failover',
-  'Policy routing',
-  'PPPoE',
-  'Hotspot',
-  'DHCP & NAT',
-  'Packet capture',
+  'React',
+  'TypeScript',
+  'Node.js',
+  'PHP',
+  'Python',
+  'PostgreSQL',
 ];
 
 // Each category carries one line of evidence from real work. No self-scored
@@ -33,6 +35,21 @@ const categories = [
     ],
   },
   {
+    name: 'Fiber & Infrastructure',
+    evidence:
+      'Execute end-to-end FTTH and FTTB installations at Ryantel, including fiber splicing, OTDR testing, CPE configuration, and fault isolation.',
+    skills: [
+      'FTTH / FTTB',
+      'Fiber Splicing',
+      'OTDR Testing',
+      'CPE Configuration',
+      'ONT Setup',
+      'TCP/IP',
+      'DNS / DHCP',
+      'Cable Routing',
+    ],
+  },
+  {
     name: 'Fault Diagnosis',
     evidence:
       "Diagnosed a multi provider outage across optics, VLAN, ARP, routing and packet capture, and proved the fault was on the upstream provider's side.",
@@ -45,17 +62,34 @@ const categories = [
     skills: ['PPPoE', 'Hotspot', 'DHCP', 'NAT', 'Provider escalation'],
   },
   {
-    name: 'Software, Automation and AI',
+    name: 'Full-Stack Development',
     evidence:
-      'Built Constel AI, a platform for building, deploying and running AI agents, and Cloud SMS Engine, a bulk SMS platform with a dashboard and API.',
+      'Shipped 5 live systems as sole engineer at Constel AI, delivering database design, backend logic, API layer, frontend UI, testing, and deployment end-to-end.',
     skills: [
       'React',
+      'Vue.js',
       'TypeScript',
+      'JavaScript',
       'Node.js',
+      'PHP',
       'Python (Flask)',
       'PostgreSQL',
+      'MySQL',
       'REST APIs',
-      'AI agents',
+      'Tailwind CSS',
+    ],
+  },
+  {
+    name: 'AI & Automation',
+    evidence:
+      'Built Constel AI, a platform for building, deploying and running LLM-powered agents with an integrated copilot.',
+    skills: [
+      'AI / LLM',
+      'Prompt Engineering',
+      'GitHub Copilot',
+      'Claude AI',
+      'MCP Tools',
+      'Cursor',
     ],
   },
 ];

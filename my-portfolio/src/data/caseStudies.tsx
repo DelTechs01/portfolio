@@ -52,16 +52,16 @@ export const caseStudiesData: CaseStudy[] = [
     title: 'EastMedic HMS - Hospital Management System',
     description: 'A comprehensive hospital management system that digitizes patient records, appointments, billing, pharmacy, and inventory for clinics and mid-sized hospitals.',
     image: '/projects/eastmedic.webp',
-    tags: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Role-Based Access'],
+    tags: ['PHP', 'MySQL', 'JavaScript', 'Role-Based Access'],
     problem: 'Clinics relied on paper records and disconnected spreadsheets, causing slow patient check-ins, billing errors, lost histories, and no real-time visibility into pharmacy stock.',
     solution: 'Built a unified HMS with electronic medical records, appointment scheduling, automated billing, pharmacy/inventory tracking, and role-based dashboards for doctors, nurses, pharmacists, and administrators.',
     architecture: {
-      description: 'Modular web application with a typed REST API, a relational database, and role-based access control protecting sensitive patient data.',
+      description: 'Modular web application with a PHP backend, a relational database, and role-based access control protecting sensitive patient data.',
       diagram: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80',
       components: [
-        'React + TypeScript frontend with role-specific dashboards',
-        'Node.js REST API with input validation and audit logging',
-        'PostgreSQL for patient records, billing, and inventory',
+        'JavaScript frontend with role-specific dashboards',
+        'PHP backend with input validation and audit logging',
+        'MySQL for patient records, billing, and inventory',
         'Role-Based Access Control (RBAC) for staff permissions',
         'Appointment scheduling with reminders and notifications',
         'Pharmacy and stock management with low-stock alerts',
@@ -80,9 +80,9 @@ export const caseStudiesData: CaseStudy[] = [
         impact: 'Consistent records and reliable cross-department reporting.'
       },
       {
-        decision: 'TypeScript across the stack',
-        rationale: 'Strong typing reduces runtime errors in a domain where mistakes are costly.',
-        impact: 'Fewer production bugs and safer refactors.'
+        decision: 'PHP backend with JavaScript frontend',
+        rationale: 'PHP offers rapid development for CRUD-heavy healthcare workflows, paired with a dynamic JavaScript UI.',
+        impact: 'Fast iteration on billing and scheduling features.'
       }
     ],
     results: [
@@ -119,7 +119,7 @@ export const caseStudiesData: CaseStudy[] = [
     title: 'Constel AI - AI Agent Platform',
     description: 'A platform for building, deploying, and running AI agents, with a built-in copilot that helps you connect tools and manage your agents from a single dashboard.',
     image: '/projects/zynthos.webp',
-    tags: ['AI Agents', 'LLM', 'Automation', 'React', 'Dashboard'],
+    tags: ['React', 'TypeScript', 'AI / LLM', 'Automation'],
     problem: 'Building and running AI agents usually means stitching together SDKs, prompts, tools, and hosting by hand, with no single place to deploy, monitor, and manage them.',
     solution: 'Constel AI lets users build agents, connect tools, deploy, and run them from one dashboard. An in-app copilot guides setup and troubleshooting, e.g. spinning up agents like Tech Post Pro and WhatsApp Support and connecting new tools to them.',
     architecture: {
@@ -172,7 +172,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     timeline: 'Ongoing',
     teamSize: 'Solo / small team',
-    role: 'Founder & Full-Stack Engineer',
+    role: 'Founder & Lead Software Engineer',
     demo: 'https://zynthos-lab.vercel.app/'
   },
   {
@@ -180,7 +180,7 @@ export const caseStudiesData: CaseStudy[] = [
     title: 'Cloud SMS Engine - Bulk SMS Platform',
     description: 'A cloud SMS platform for sending, scheduling, and tracking bulk and transactional messages through a simple dashboard and API.',
     image: '/projects/cloudsms.webp',
-    tags: ['Bulk SMS', 'SMS API', 'Scheduling', 'Dashboard', 'Cloud'],
+    tags: ['React', 'Node.js', 'REST API', 'Dashboard'],
     problem: 'Businesses needed a reliable way to send bulk and transactional SMS at scale, schedule campaigns, and track delivery, without building messaging infrastructure themselves.',
     solution: 'Built a cloud SMS engine with a dashboard for composing and scheduling campaigns, contact management, delivery tracking, and an API so other apps can send messages programmatically.',
     architecture: {
@@ -241,7 +241,7 @@ export const caseStudiesData: CaseStudy[] = [
     title: 'Cloud ISP Engine - ISP Billing & Management',
     description: 'A billing and management system for Internet Service Providers: customer accounts, subscription plans, invoicing, M-Pesa payments, and MikroTik PPPoE and hotspot control from one console.',
     image: '/projects/cloudisp.webp',
-    tags: ['ISP Billing', 'M-Pesa', 'MikroTik', 'PPPoE & Hotspot', 'RADIUS'],
+    tags: ['React', 'PostgreSQL', 'Payments', 'ISP Billing'],
     problem: 'Internet Service Providers juggled customer accounts, plans, invoices, and payments across spreadsheets and manual processes, making billing slow and error-prone.',
     solution: 'Built a cloud billing engine that manages customers and subscription plans, generates invoices automatically, tracks payments, and gives operators a dashboard for the whole billing lifecycle.',
     architecture: {
@@ -302,7 +302,7 @@ export const caseStudiesData: CaseStudy[] = [
     title: 'MUA ODEL - University E-Learning Portal',
     description: 'The Open, Distance & E-Learning (ODEL) portal for Management University of Africa, giving students online access to their courses, learning materials, and activities.',
     image: '/projects/muaodel.webp',
-    tags: ['E-Learning', 'ODEL', 'LMS', 'Education', 'Web'],
+    tags: ['React', 'Tailwind CSS', 'PHP', 'MySQL'],
     problem: 'Distance-learning students needed one online place to reach their courses, study materials, and activities without having to be on campus.',
     solution: 'An ODEL portal where students log in to access enrolled courses, download materials, and take part in online learning for Management University of Africa.',
     architecture: {
