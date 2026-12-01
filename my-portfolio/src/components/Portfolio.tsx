@@ -176,7 +176,7 @@ const Portfolio = () => {
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
               3+ years shipping live systems across education, healthcare,
-              telecommunications, and AI -- while delivering enterprise
+              telecommunications, and AI while delivering enterprise
               FTTH/FTTB installations and network configurations in the field.
               Full-stack development meets hands-on networking, from REST APIs
               to fiber splicing.
@@ -244,7 +244,7 @@ const Portfolio = () => {
                   <span className="text-lg text-muted-foreground">live</span>
                 </p>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Education, healthcare, telecoms, ISP billing, and AI -- shipped
+                  Education, healthcare, telecoms, ISP billing, and AI shipped
                   end-to-end as sole engineer.
                 </p>
                 <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium transition-colors group-hover:text-primary">

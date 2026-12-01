@@ -21,7 +21,7 @@ const experience = [
     title: "Founder & Lead Software Engineer",
     company: "Constel AI",
     location: "Nairobi, Kenya (Remote)",
-    period: "Jan 2024 -- Present",
+    period: "Jan 2024 Present",
     highlights: [
       "Architected and launched MUA ODeL, the official eLearning platform for Management University of Africa",
       "Engineered EastMedic HMS, a hospital management system for patient records, billing, and pharmacy inventory",
@@ -34,7 +34,7 @@ const experience = [
     title: "Senior Network Technician",
     company: "Ryantel",
     location: "Kenya",
-    period: "2024 -- Present",
+    period: "2024 Present",
     highlights: [
       "Execute end-to-end FTTH and FTTB installations including aerial fiber runs, cable routing, and drop terminations",
       "Configure CPE, ONTs, routers, and switches for residential and enterprise clients",
@@ -46,7 +46,7 @@ const experience = [
     title: "Software Development Engineer (Trainee)",
     company: "Power Learn Project",
     location: "Remote",
-    period: "Feb 2023 -- Mar 2025",
+    period: "Feb 2023 Mar 2025",
     highlights: [
       "Completed intensive MERN full-stack development program, building 10+ web applications",
       "Designed and deployed RESTful APIs with authentication and role-based access control",
