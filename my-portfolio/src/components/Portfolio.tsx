@@ -142,7 +142,7 @@ const Portfolio = () => {
     title: "Home",
     isHome: true,
     description:
-      "Kweyu Delron - Network engineer and software engineer in Nairobi. MikroTik RouterOS 7, ISP operations, and web platforms for billing, messaging and AI agents.",
+      "Delron Kweyu - Software engineer and network engineer in Nairobi. 5 live systems across education, healthcare, telecoms, and AI. FTTH/FTTB infrastructure and MikroTik RouterOS 7.",
   });
 
   return (
@@ -160,25 +160,26 @@ const Portfolio = () => {
           >
             <div className="min-w-0">
             <p className="label-mono mb-6 flex flex-wrap items-center gap-x-3 gap-y-1">
-              <span className="text-primary">Network &amp; Software Engineer</span>
+              <span className="text-primary">Software Engineer &amp; Network Engineer</span>
               <span aria-hidden className="hidden h-px w-6 bg-border sm:block" />
               Nairobi, Kenya
             </p>
 
             <h1 className="text-[clamp(2.75rem,6.5vw,4.75rem)] font-medium leading-[1.02] tracking-[-0.04em]">
-              Kweyu Delron
+              Delron Kweyu
             </h1>
 
             <p className="mt-6 max-w-2xl text-2xl font-medium leading-snug tracking-[-0.02em] text-muted-foreground md:text-3xl">
-              I design resilient ISP networks and build the software around
-              them.
+              I build production web platforms and deploy fiber-optic network
+              infrastructure.
             </p>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              I deploy fiber-optic network infrastructure (FTTH/FTTB), design
-              load balancing and failover on MikroTik RouterOS 7, and build web
-              platforms for education, healthcare, billing, messaging and AI
-              agents. 5 live systems shipped end-to-end as sole engineer.
+              3+ years shipping live systems across education, healthcare,
+              telecommunications, and AI -- while delivering enterprise
+              FTTH/FTTB installations and network configurations in the field.
+              Full-stack development meets hands-on networking, from REST APIs
+              to fiber splicing.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-3">
@@ -229,30 +230,50 @@ const Portfolio = () => {
             </div>
             </div>
 
-            {/* Featured result: the strongest piece of evidence, above the fold */}
-            <Link
-              href="/work/dual-link-failover"
-              className="group block rounded-2xl border border-border bg-card/60 p-6 backdrop-blur transition-colors hover:border-primary/40"
-            >
-              <p className="label-mono">Featured result</p>
-              <p className="mt-5 flex items-baseline gap-2">
-                <span className="text-5xl font-medium tracking-[-0.04em]">
-                  224
+            {/* Featured highlights: software + network, above the fold */}
+            <div className="flex flex-col gap-4">
+              <Link
+                href="/projects"
+                className="group block rounded-2xl border border-border bg-card/60 p-5 backdrop-blur transition-colors hover:border-primary/40"
+              >
+                <p className="label-mono">Production systems</p>
+                <p className="mt-4 flex items-baseline gap-2">
+                  <span className="text-5xl font-medium tracking-[-0.04em]">
+                    5
+                  </span>
+                  <span className="text-lg text-muted-foreground">live</span>
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Education, healthcare, telecoms, ISP billing, and AI -- shipped
+                  end-to-end as sole engineer.
+                </p>
+                <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium transition-colors group-hover:text-primary">
+                  View projects
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
                 </span>
-                <span className="text-lg text-muted-foreground">Mbps</span>
-              </p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                Usable capacity, up from 190 Mbps, with no customer downtime.
-              </p>
-              <p className="mt-5 border-t border-border pt-5 text-sm leading-relaxed">
-                Dual link load balancing and automatic failover on MikroTik
-                RouterOS 7.
-              </p>
-              <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium transition-colors group-hover:text-primary">
-                Read the case study
-                <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
-              </span>
-            </Link>
+              </Link>
+
+              <Link
+                href="/work/dual-link-failover"
+                className="group block rounded-2xl border border-border bg-card/60 p-5 backdrop-blur transition-colors hover:border-primary/40"
+              >
+                <p className="label-mono">Network result</p>
+                <p className="mt-4 flex items-baseline gap-2">
+                  <span className="text-4xl font-medium tracking-[-0.04em]">
+                    224
+                  </span>
+                  <span className="text-base text-muted-foreground">Mbps</span>
+                </p>
+                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                  Up from 190 Mbps, zero downtime. MikroTik RouterOS 7
+                  failover.
+                </p>
+                <span className="mt-3 inline-flex items-center gap-2 text-sm font-medium transition-colors group-hover:text-primary">
+                  Read case study
+                  <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+                </span>
+              </Link>
+            </div>
           </motion.div>
 
           {/* Stats: one quiet, scannable row */}
@@ -374,25 +395,24 @@ const Portfolio = () => {
         <div className="grid gap-10 md:grid-cols-[1fr_15rem] md:gap-14">
           <Reveal>
             <h2 className="text-2xl font-medium leading-snug tracking-[-0.025em] md:text-4xl md:leading-[1.15]">
-              I&apos;m a network engineer and software engineer working at an
-              internet service provider,{" "}
+              Software engineer and network engineer{" "}
               <span className="text-muted-foreground">
-                building reliable networks and the software that runs alongside
-                them.
+                combining full-stack development with hands-on fiber-optic
+                infrastructure.
               </span>
             </h2>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-              On MikroTik RouterOS 7 I designed dual link load balancing and
-              automatic failover that raised usable capacity from 190 to 224
-              Mbps with no customer downtime. I also build web platforms: AI
-              agents, bulk SMS and ISP billing.
+              Founder at Constel AI, shipping production platforms across
+              education, healthcare, telecoms, and AI. Senior Network
+              Technician at Ryantel, delivering FTTH/FTTB installations and
+              MikroTik RouterOS 7 configurations in the field.
             </p>
           </Reveal>
 
           <Reveal delay={0.08} className="order-first md:order-none">
             <img
               src="/Profile.jpg"
-              alt="Kweyu Delron - Network & Software Engineer"
+              alt="Delron Kweyu - Software & Network Engineer"
               width={480}
               height={480}
               loading="lazy"
